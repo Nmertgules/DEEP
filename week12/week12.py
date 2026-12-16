@@ -3,12 +3,32 @@
 import argparse
 import json
 from pathlib import Path
+from statistics import median
 
 from conveyor_week12 import (
     clean_ranges, scan_video, score_crossings, threshold_plots, threshold_trials, track_crossings, write_counted_video,
 )
 from data_week12 import FIXTURES, VIDEOS, open_dataset, read_json, write_json
 from matching_week12 import compare_numpy, fixture_trials, read_gray, six_methods
+
+
+def cropped_template_trials(path, template, labels, truth):
+    height, width = template.shape
+    results = []
+    for ratio in (0.82, 0.65):
+        inner_h = max(1, round(height * ratio))
+        inner_w = max(1, round(width * ratio))
+        top, left = (height - inner_h) // 2, (width - inner_w) // 2
+        crop = template[top:top + inner_h, left:left + inner_w].copy()
+        frames, scores = scan_video(path, crop, labels)
+        trials = threshold_trials(frames, truth)
+        results.append({
+            "boyut_yx": list(crop.shape),
+            "skor_medyanlari": {kind: round(median(values), 4) for kind, values in scores.items() if values},
+            "hatasiz_araliklar": clean_ranges(trials),
+            "esik_taramasi": trials,
+        })
+    return results
 
 
 def run(source=None, demo=False, output=Path(__file__).with_name("results"), threshold=None):
@@ -45,7 +65,8 @@ def run(source=None, demo=False, output=Path(__file__).with_name("results"), thr
                 threshold_plots(trials, scores, alt_scores, output)
                 report["esikler"] = {"bant_sablonu": trials, "fikstur_sablonu": alternate,
                                     "bant_hatasiz_araliklar": clean_ranges(trials),
-                                    "fikstur_hatasiz_araliklar": clean_ranges(alternate)}
+                                    "fikstur_hatasiz_araliklar": clean_ranges(alternate),
+                                    "merkezden_kirpilmis_fikstur": cropped_template_trials(path, fixture_template, labels, truth)}
     write_json(output / "sonuclar.json", report)
     return report
 

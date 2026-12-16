@@ -27,7 +27,7 @@ Tablodaki ölçümler **bağımsız üretilen sentetik demoya** ait. Ders arşiv
 | 2. Fikstür cepleri | Eşik ve NMS ile tek kutu bırak. Tespit merkezlerinden `4 × 6` düzenini çıkar. Boşluk için cep ve plaka parlaklığını karşılaştır. Eğiklik için döndürülmüş şablonla en iyi açıyı ara. Sonuçları dört sınıfta ver ve 24 gerçek etiketle karşılaştır. [Cep sınıfları](results/demo/02_cep_siniflari.png) |
 | 3. NumPy ile SSD ve NCC | Doğrudan kayan pencere ve FFT ile skor üret. Hata ve süreyi OpenCV ile karşılaştır. FFT sürümünde pencere toplamları integral görüntüden alınır. NCC, yerel ortalamayı ve ölçeği giderdiği için eğimli ışıkta daha çok gerçek eşleşme buldu. [Dayanıklılık](results/demo/03_ssd_ncc.png) |
 | 4. Konveyörde sayım | Her karede şablon + NMS çalıştır. Tespitleri öngörülen konuma göre bire bir ilişkilendir. Merkez `x=480` çizgisini soldan sağa geçtiğinde her izi bir kez say. Geçişleri cevap dosyasıyla ±2 kare içinde eşleştir. [Kolay video](results/demo/04_sayim_kolay.mp4) · [Zor video](results/demo/04_sayim_zor.mp4) |
-| 5. Eşik ve şablon analizi | Zor videoyu `0,50–0,90` aralığında karşılaştır. Nesne türüne göre skor dağılımını ve fikstür şablonuyla aynı eşiklerin sonucunu incele. [Grafikler](results/demo/05_esik_ve_sablon.png) |
+| 5. Eşik ve şablon analizi | Zor videoyu `0,50–0,90` aralığında karşılaştır. Nesne türüne göre skorları, tam fikstür şablonunu ve merkezden kırpılmış iki boyutu incele. [Grafikler](results/demo/05_esik_ve_sablon.png) · [Tam eşik tabloları](results/demo/sonuclar.json) |
 
 ## Sentetik demo sonuçları
 
@@ -40,4 +40,4 @@ Tablodaki ölçümler **bağımsız üretilen sentetik demoya** ait. Ders arşiv
 | A ve eğimli ışık, en güçlü 20 tepe | SSD `16/20`, NCC `20/20` |
 | Kolay ve zor konveyör, eşik `0,76` | Sırasıyla `8/8` ve `7/7` doğru geçiş |
 
-Zor demoda `0,50` eşiği altı yabancı nesneyi de saydı. Bant şablonuyla `0,74–0,79` arasında yanlış ve kaçan geçiş çıkmadı. `0,90` eşiğinde iki hedef kaçtı. Aynı videoda fikstür şablonu farklı arka plan nedeniyle `0,80` eşiğinde yedi hedefin tamamını kaçırdı. Temiz plakada özdeş parçalar aynı en iyi skora çok yakın çıkabildiği için konum eşitliği ile skor farkı ayrı ayrı kaydedildi. [Ölçüm dosyası](results/demo/sonuclar.json)
+Zor demoda `0,50` eşiği altı yabancı nesneyi de saydı. Bant şablonuyla `0,74–0,79` arasında yanlış ve kaçan geçiş çıkmadı. `0,90` eşiğinde iki hedef kaçtı. Aynı videoda tam fikstür şablonu `0,80` eşiğinde yedi hedefin tamamını kaçırdı. Merkezden kırpılan `56 × 56` şablonun hatasız aralığı `0,61–0,68`, `44 × 44` şablonun aralığı `0,61–0,75` oldu. Temiz plakada özdeş parçalar aynı en iyi skora çok yakın çıkabildiği için konum eşitliği ile skor farkı ayrı ayrı kaydedildi. [Ölçüm dosyası](results/demo/sonuclar.json)

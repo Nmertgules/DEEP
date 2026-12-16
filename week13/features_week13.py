@@ -6,6 +6,8 @@ from PIL import Image
 
 
 GROUPS = ("HSV", "LBP", "HOG", "Diger")
+RGB_BINS = (4, 4, 4)
+HSV_BINS = (8, 3, 3)
 NEIGHBORS = ((-1, 0), (-1, 1), (0, 1), (1, 1), (1, 0), (1, -1), (0, -1), (-1, -1))
 
 
@@ -26,7 +28,7 @@ def to_hsv(rgb):
 
 
 def color_histogram(rgb, hsv=False):
-    shape = (8, 3, 3) if hsv else (4, 4, 4)
+    shape = HSV_BINS if hsv else RGB_BINS
     colors = to_hsv(rgb) if hsv else np.asarray(rgb, dtype=np.float64) / 255.0
     labels = np.clip((colors * shape).astype(int), 0, np.array(shape) - 1)
     bins = np.ravel_multi_index(np.moveaxis(labels, -1, 0), shape)

@@ -58,6 +58,9 @@ def run(image_path=None, output=Path(__file__).with_name("results")):
     # Görev 1. Her kutu için ikili maske üzerinde toplam alarak komşu sayılır.
     gray_scale = dict(cmap="gray", vmin=0, vmax=255)
     histogram = local_histogram_mode(gray)
+    raw_histogram_path = output / "01_yerel_histogram_ham.png"
+    if not cv2.imwrite(str(raw_histogram_path), histogram):
+        raise OSError(f"Ham histogram sonucu yazılamadı ({raw_histogram_path}).")
     save_panels(
         output / "01_yerel_histogram.png",
         [("Girdi", gray, gray_scale), ("5 × 5 komşuluk modu", histogram, gray_scale)],

@@ -8,7 +8,7 @@
 
 | Görev | İşlem |
 | --- | --- |
-| 1. Renk histogramı | RGB kanallarını birlikte `4 × 4 × 4`, HSV kanallarını `8 × 3 × 3` kutuya ayırdım. Her vektörü toplamı 1 olacak şekilde normalize ettim. |
+| 1. Renk histogramı | RGB kanallarını birlikte `4 × 4 × 4`, HSV kanallarını `8 × 3 × 3` kutuya ayırdım. Her vektörü toplamı 1 olacak şekilde normalize ettim ve çubukları kutularının merkez rengiyle çizdim. |
 | 2. LBP, HOG ve diğer öznitelikler | Sekiz komşulu yönlü uniform LBP `59`, `64 × 64` ROI’den çıkarılan 9 yönlü HOG `1764` boyutlu. Ortalama, standart sapma ve üçüncü renk momenti, beş GLCM ölçüsü ve iki kenar ölçüsü `16` değer daha veriyor. `72 + 59 + 1764 + 16 = 1911` boyutlu birleşik vektör oluşuyor. [Öznitelik grafikleri](results/02_oznitelik_vektorleri.png) |
 | 3. Yakınlık | Öklid, kosinüs, kesişim, ki-kare ve Bhattacharyya ile adayları sıraladım. Birleşik ölçü renk için histogram kesişimi, LBP için `1 − Bhattacharyya`, HOG için kosinüs ve diğer öznitelikler için ölçeklenmiş Öklid’den gelen benzerliği ağırlıklandırıyor. [Benzerlik matrisi ve dayanıklılık](results/03_eslesme_ve_dayaniklilik.png) |
 

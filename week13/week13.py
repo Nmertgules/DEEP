@@ -6,12 +6,13 @@ import json
 from pathlib import Path
 
 import matplotlib.pyplot as plt
+from matplotlib.colors import hsv_to_rgb
 from matplotlib.patches import Rectangle
 import numpy as np
 from PIL import Image
 
 from features_week13 import (
-    GROUPS, bhattacharyya, chi_square, cosine, describe, euclidean, group_scores,
+    GROUPS, HSV_BINS, RGB_BINS, bhattacharyya, chi_square, cosine, describe, euclidean, group_scores,
     hog_vector, intersection, joint_vector, lbp_codes, to_gray,
 )
 
@@ -143,8 +144,12 @@ def plot_vectors(patch, features, output):
         ax.imshow(image, cmap=cmap)
         ax.set_title(title)
         ax.set_axis_off()
-    for ax, title, bins in zip(axes[1], ("RGB", "HSV", "LBP"), (64, 72, 59)):
-        ax.bar(np.arange(bins), features[title], color="#316784", width=0.8)
+    rgb_centers = (np.indices(RGB_BINS).reshape(3, -1).T + 0.5) / RGB_BINS
+    hsv_centers = (np.indices(HSV_BINS).reshape(3, -1).T + 0.5) / HSV_BINS
+    palettes = (rgb_centers, hsv_to_rgb(hsv_centers), "#316784")
+    for ax, title, palette in zip(axes[1], ("RGB", "HSV", "LBP"), palettes):
+        bins = len(features[title])
+        ax.bar(np.arange(bins), features[title], color=palette, width=0.8)
         ax.set(title=f"{title} · {bins} boyut", xlabel="Kutu", ylabel="Oran")
     fig.savefig(output / "02_oznitelik_vektorleri.png", dpi=115)
     plt.close(fig)

@@ -8,7 +8,7 @@
 
 | Görev | Yöntem | Çıktı |
 | --- | --- | --- |
-| 1. Parlaklık histogramı | Pikseller `değer // 32` ile sekiz aralığa ayrıldı. Sekiz ikili maskeye `5 × 5` pencere toplamı uygulandı. En çok oy alan aralığın numarası 32 ile çarpıldı. Eşitlikte küçük aralık, kenarlarda yansıtma kullanıldı. | [Yerel mod](results/01_yerel_histogram.png) · [3, 5 ve 9 piksel karşılaştırması](results/01_pencere_etkisi.png) |
+| 1. Parlaklık histogramı | Pikseller `değer // 32` ile sekiz aralığa ayrıldı. Sekiz ikili maskeye `5 × 5` pencere toplamı uygulandı. En çok oy alan aralığın numarası 32 ile çarpıldı. Eşitlikte küçük aralık, kenarlarda yansıtma kullanıldı. | [Ham sonuç PNG](results/01_yerel_histogram_ham.png) · [Yerel mod görseli](results/01_yerel_histogram.png) · [3, 5 ve 9 piksel karşılaştırması](results/01_pencere_etkisi.png) |
 | 2. LBP | Merkez çevresinde `R=2`, `P=16`, `uniform` kodlama. Paraların üstündeki desenler ile düz bölgeler farklı kod dağılımları oluşturuyor. | [LBP görüntüsü](results/02_lbp.png) |
 | 3. HOG | `16 × 16` piksellik hücreler, `1 × 1` bloklar ve 8 yön kutusu. Bu görüntüde 3.456 elemanlı vektör çıktı. | [HOG görüntüsü](results/03_hog.png) |
 | 4. SIFT | OpenCV, 655 nokta ve nokta başına 128 bileşen üretti. Çizimde dairenin boyutu ölçeği ve yarıçap çizgisi yönü gösteriyor. | [SIFT noktaları](results/04_sift.png) |
