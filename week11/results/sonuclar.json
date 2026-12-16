@@ -1,0 +1,29 @@
+{
+  "girdi": "skimage.data.coins",
+  "boyut": [
+    303,
+    384
+  ],
+  "histogram_seviyeleri": [
+    0,
+    32,
+    64,
+    96,
+    128,
+    160,
+    192,
+    224
+  ],
+  "lbp_gozlenen_kod": 18,
+  "hog_vektor_boyutu": 3456,
+  "sift_nokta": 655,
+  "sift_tanimlayici": [
+    655,
+    128
+  ],
+  "orb_nokta": 500,
+  "orb_tanimlayici": [
+    500,
+    32
+  ]
+}
