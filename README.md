@@ -17,6 +17,6 @@ Each week's assignments, README, results, and available output figures are kept 
 | 7 | [week7](week7/) | [Week 7 README](week7/README.md) |
 | 9 | [week9](week9/) | [Week 9 README](week9/README.md) |
 | 10 | [week10](week10/) | [Week 10 README](week10/README.md) |
-| 11 | [week11](week11/) | [Image features](week11/README.md) |
-| 12 | [week12](week12/) | [Template matching](week12/README.md) |
-| 13 | [week13](week13/) | [Feature vectors](week13/README.md) |
+| 11 | [week11](week11/) | [Week 11](week11/README.md) |
+| 12 | [week12](week12/) | [Week 12](week12/README.md) |
+| 13 | [week13](week13/) | [Week 13](week13/README.md) |
