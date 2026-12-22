@@ -1,0 +1,667 @@
+{
+  "veri": {
+    "tur": "arsiv",
+    "md5": "3138e1922a9193bfa496528edbbc45d0",
+    "caltechdata_arsivi": true
+  },
+  "seed": 14,
+  "opencv": "4.14.0",
+  "siniflar": [
+    "airplanes",
+    "Motorbikes",
+    "watch",
+    "bonsai",
+    "butterfly"
+  ],
+  "dagilim": {
+    "airplanes": {
+      "egitim": 70,
+      "test": 30
+    },
+    "Motorbikes": {
+      "egitim": 70,
+      "test": 30
+    },
+    "watch": {
+      "egitim": 70,
+      "test": 30
+    },
+    "bonsai": {
+      "egitim": 70,
+      "test": 30
+    },
+    "butterfly": {
+      "egitim": 64,
+      "test": 27
+    }
+  },
+  "X_egitim": [
+    344,
+    1895
+  ],
+  "X_test": [
+    147,
+    1895
+  ],
+  "etiket_egitim": [
+    344,
+    1
+  ],
+  "etiket_test": [
+    147,
+    1
+  ],
+  "X_tipi": "float32",
+  "etiket_tipi": "int32",
+  "gruplar": {
+    "renk": 72,
+    "lbp": 59,
+    "hog": 1764
+  },
+  "modeller": {
+    "KNN_OZEL_1": {
+      "dogru": 122,
+      "toplam": 147,
+      "dogruluk": 0.8299319727891157,
+      "matris": [
+        [
+          29,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          29,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          26,
+          2,
+          0
+        ],
+        [
+          2,
+          4,
+          0,
+          23,
+          1
+        ],
+        [
+          0,
+          3,
+          6,
+          3,
+          15
+        ]
+      ]
+    },
+    "KNN_OZEL_3": {
+      "dogru": 128,
+      "toplam": 147,
+      "dogruluk": 0.8707482993197279,
+      "matris": [
+        [
+          28,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          27,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          0,
+          26,
+          0
+        ],
+        [
+          0,
+          2,
+          7,
+          1,
+          17
+        ]
+      ]
+    },
+    "KNN_OZEL_5": {
+      "dogru": 124,
+      "toplam": 147,
+      "dogruluk": 0.8435374149659864,
+      "matris": [
+        [
+          28,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          27,
+          2,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          24,
+          1
+        ],
+        [
+          0,
+          3,
+          7,
+          2,
+          15
+        ]
+      ]
+    },
+    "KNN_OPENCV_1": {
+      "dogru": 113,
+      "toplam": 147,
+      "dogruluk": 0.7687074829931972,
+      "matris": [
+        [
+          28,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          29,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          23,
+          4,
+          1
+        ],
+        [
+          3,
+          5,
+          2,
+          19,
+          1
+        ],
+        [
+          1,
+          2,
+          5,
+          5,
+          14
+        ]
+      ]
+    },
+    "KNN_OPENCV_3": {
+      "dogru": 111,
+      "toplam": 147,
+      "dogruluk": 0.7551020408163265,
+      "matris": [
+        [
+          27,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          29,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          23,
+          1,
+          2
+        ],
+        [
+          1,
+          6,
+          4,
+          19,
+          0
+        ],
+        [
+          2,
+          2,
+          7,
+          3,
+          13
+        ]
+      ]
+    },
+    "KNN_OPENCV_5": {
+      "dogru": 105,
+      "toplam": 147,
+      "dogruluk": 0.7142857142857143,
+      "matris": [
+        [
+          27,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          27,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          21,
+          2,
+          3
+        ],
+        [
+          1,
+          7,
+          3,
+          18,
+          1
+        ],
+        [
+          2,
+          1,
+          8,
+          4,
+          12
+        ]
+      ]
+    },
+    "SVM_LINEAR": {
+      "dogru": 136,
+      "toplam": 147,
+      "dogruluk": 0.9251700680272109,
+      "matris": [
+        [
+          28,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          26,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          29,
+          1
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          23
+        ]
+      ]
+    },
+    "SVM_RBF": {
+      "dogru": 137,
+      "toplam": 147,
+      "dogruluk": 0.9319727891156463,
+      "matris": [
+        [
+          28,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          27,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          29,
+          1
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          23
+        ]
+      ]
+    },
+    "RTREES": {
+      "dogru": 129,
+      "toplam": 147,
+      "dogruluk": 0.8775510204081632,
+      "matris": [
+        [
+          27,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          28,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          25,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          28,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          21
+        ]
+      ]
+    }
+  },
+  "en_iyi": "SVM_RBF",
+  "ozellik_karsilastirmasi": {
+    "hepsi": {
+      "boyut": 1895,
+      "dogru": 137,
+      "toplam": 147,
+      "dogruluk": 0.9319727891156463,
+      "matris": [
+        [
+          28,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          27,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          29,
+          1
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          23
+        ]
+      ]
+    },
+    "renk": {
+      "boyut": 72,
+      "dogru": 85,
+      "toplam": 147,
+      "dogruluk": 0.5782312925170068,
+      "matris": [
+        [
+          24,
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          23,
+          4,
+          2,
+          1
+        ],
+        [
+          3,
+          6,
+          10,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          3,
+          15,
+          5
+        ],
+        [
+          0,
+          4,
+          5,
+          5,
+          13
+        ]
+      ]
+    },
+    "lbp": {
+      "boyut": 59,
+      "dogru": 101,
+      "toplam": 147,
+      "dogruluk": 0.6870748299319728,
+      "matris": [
+        [
+          23,
+          2,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          25,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          5,
+          19,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          0,
+          22,
+          2
+        ],
+        [
+          1,
+          4,
+          9,
+          1,
+          12
+        ]
+      ]
+    },
+    "hog": {
+      "boyut": 1764,
+      "dogru": 136,
+      "toplam": 147,
+      "dogruluk": 0.9251700680272109,
+      "matris": [
+        [
+          27,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          27,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          3,
+          22
+        ]
+      ]
+    }
+  },
+  "yanlis_ornekler": [
+    {
+      "i": 8,
+      "model": "SVM_RBF",
+      "resim": "watch/image_0069.jpg",
+      "gercek": "watch",
+      "tahmin": "butterfly"
+    },
+    {
+      "i": 18,
+      "model": "SVM_RBF",
+      "resim": "butterfly/image_0044.jpg",
+      "gercek": "butterfly",
+      "tahmin": "watch"
+    },
+    {
+      "i": 32,
+      "model": "SVM_RBF",
+      "resim": "bonsai/image_0083.jpg",
+      "gercek": "bonsai",
+      "tahmin": "butterfly"
+    },
+    {
+      "i": 40,
+      "model": "SVM_RBF",
+      "resim": "butterfly/image_0020.jpg",
+      "gercek": "butterfly",
+      "tahmin": "watch"
+    },
+    {
+      "i": 53,
+      "model": "SVM_RBF",
+      "resim": "watch/image_0100.jpg",
+      "gercek": "watch",
+      "tahmin": "airplanes"
+    }
+  ],
+  "yeniden_yuklenen_modeller": [
+    "models/hepsi/SVM_LINEAR.xml.gz",
+    "models/hepsi/SVM_RBF.xml.gz",
+    "models/hepsi/RTREES.xml.gz",
+    "models/renk/SVM_LINEAR.xml.gz",
+    "models/renk/SVM_RBF.xml.gz",
+    "models/renk/RTREES.xml.gz",
+    "models/lbp/SVM_LINEAR.xml.gz",
+    "models/lbp/SVM_RBF.xml.gz",
+    "models/lbp/RTREES.xml.gz",
+    "models/hog/SVM_LINEAR.xml.gz",
+    "models/hog/SVM_RBF.xml.gz",
+    "models/hog/RTREES.xml.gz"
+  ]
+}
