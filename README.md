@@ -22,11 +22,12 @@ Each week's assignments, README, results, and available output figures are kept 
 | 13 | [week13](week13/) | [Week 13](week13/README.md) |
 | 14 | [week14](week14/) | [Week 14](week14/README.md) |
 
-## Week 12–13 GitHub history
+## Week 11–13 GitHub history
 
-The assignments were on the `individual-weeks-11-13` branch when the pull request opened on 16 December 2026 at 14:23. The pull request was merged into `main` on 22 December 2026 at 10:23. All times are in Türkiye time (UTC+3). [PR #9](https://github.com/Nmertgules/DEEP/pull/9)
+The assignments were on the `individual-weeks-11-13` branch when the pull request opened on 16 December 2026 at 14:23. The pull request was merged into `main` on 22 December 2026 at 10:23. All times are in Türkiye time (UTC+3). [Original branch](https://github.com/Nmertgules/DEEP/tree/individual-weeks-11-13) · [PR #9](https://github.com/Nmertgules/DEEP/pull/9)
 
 | Week | First commit | Last folder change before merge | Original branch |
 | --- | --- | --- | --- |
+| 11 | [16 December 2026 at 14:20](https://github.com/Nmertgules/DEEP/commit/cea839bd6ea8eb4a35ad760c0f721a5490f5ac03) | [16 December 2026 at 15:27](https://github.com/Nmertgules/DEEP/commit/3a240677666f6e93507e5da77cd0d7d91abd7e1e) | [Week 11 files](https://github.com/Nmertgules/DEEP/tree/individual-weeks-11-13/week11) |
 | 12 | [16 December 2026 at 14:22](https://github.com/Nmertgules/DEEP/commit/72274377bddf93be36d20f3e3601912b3a5c66e5) | [16 December 2026 at 15:27](https://github.com/Nmertgules/DEEP/commit/3a240677666f6e93507e5da77cd0d7d91abd7e1e) | [Week 12 files](https://github.com/Nmertgules/DEEP/tree/individual-weeks-11-13/week12) |
 | 13 | [16 December 2026 at 14:23](https://github.com/Nmertgules/DEEP/commit/2ed8a6aeaeae7aa958155ee0e81e3c710e978ab1) | [16 December 2026 at 15:27](https://github.com/Nmertgules/DEEP/commit/3a240677666f6e93507e5da77cd0d7d91abd7e1e) | [Week 13 files](https://github.com/Nmertgules/DEEP/tree/individual-weeks-11-13/week13) |
