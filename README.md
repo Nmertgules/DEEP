@@ -2,7 +2,7 @@
 
 **Weeks 1–10** · Group work by Nmertgules and Iliya
 
-**Weeks 11–13** · Individual work by Nmertgules
+**Weeks 11–14** · Individual work by Nmertgules
 
 Each week's assignments, README, results, and available output figures are kept in that week's own folder. Open the corresponding README for task descriptions, execution instructions, and results.
 
@@ -20,3 +20,4 @@ Each week's assignments, README, results, and available output figures are kept 
 | 11 | [week11](week11/) | [Week 11](week11/README.md) |
 | 12 | [week12](week12/) | [Week 12](week12/README.md) |
 | 13 | [week13](week13/) | [Week 13](week13/README.md) |
+| 14 | [week14](week14/) | [Week 14](week14/README.md) |
