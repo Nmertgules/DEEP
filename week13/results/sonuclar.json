@@ -1,0 +1,186 @@
+{
+  "roi_sayisi": 48,
+  "roi_boyutu": 48,
+  "boyutlar": {
+    "RGB": 64,
+    "HSV": 72,
+    "LBP": 59,
+    "HOG": 1764,
+    "Diger": 16
+  },
+  "birlesik_boyut": 1911,
+  "yontemler": {
+    "RGB": {
+      "Oklid": {
+        "isabet": 42,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.292
+      },
+      "Kosinüs": {
+        "isabet": 43,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.25
+      },
+      "Kesişim": {
+        "isabet": 45,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.146
+      },
+      "Ki-kare": {
+        "isabet": 44,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.167
+      },
+      "Bhattacharyya": {
+        "isabet": 43,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.25
+      }
+    },
+    "HSV": {
+      "Oklid": {
+        "isabet": 46,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.062
+      },
+      "Kosinüs": {
+        "isabet": 47,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.062
+      },
+      "Kesişim": {
+        "isabet": 47,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.042
+      },
+      "Ki-kare": {
+        "isabet": 48,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.0
+      },
+      "Bhattacharyya": {
+        "isabet": 47,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.042
+      }
+    },
+    "LBP": {
+      "Oklid": {
+        "isabet": 46,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.729
+      },
+      "Kosinüs": {
+        "isabet": 45,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.875
+      },
+      "Kesişim": {
+        "isabet": 46,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.167
+      },
+      "Ki-kare": {
+        "isabet": 47,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.062
+      },
+      "Bhattacharyya": {
+        "isabet": 47,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.062
+      }
+    },
+    "HOG": {
+      "Oklid": {
+        "isabet": 48,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.0
+      },
+      "Kosinüs": {
+        "isabet": 48,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.0
+      }
+    },
+    "Diger": {
+      "Oklid": {
+        "isabet": 39,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 2.0
+      },
+      "Kosinüs": {
+        "isabet": 36,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 2.354
+      }
+    },
+    "Birlesik": {
+      "Oklid": {
+        "isabet": 48,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.0
+      },
+      "Kosinüs": {
+        "isabet": 48,
+        "aday": 48,
+        "ortalama_dogru_es_sirasi": 1.0
+      }
+    }
+  },
+  "agirlikli_yontem": {
+    "isabet": 48,
+    "aday": 48,
+    "ortalama_dogru_es_sirasi": 1.0
+  },
+  "dayaniklilik_isabetleri": {
+    "Normal": {
+      "HSV": 47,
+      "LBP": 47,
+      "HOG": 48,
+      "Diger": 40,
+      "Eşit ağırlık": 48,
+      "HOG × 3": 48
+    },
+    "Parlaklık +%30": {
+      "HSV": 40,
+      "LBP": 40,
+      "HOG": 48,
+      "Diger": 14,
+      "Eşit ağırlık": 46,
+      "HOG × 3": 48
+    },
+    "Parlaklık -%30": {
+      "HSV": 35,
+      "LBP": 47,
+      "HOG": 48,
+      "Diger": 12,
+      "Eşit ağırlık": 48,
+      "HOG × 3": 48
+    },
+    "Gürültü": {
+      "HSV": 14,
+      "LBP": 11,
+      "HOG": 45,
+      "Diger": 9,
+      "Eşit ağırlık": 44,
+      "HOG × 3": 46
+    },
+    "Karanlık ve gürültü": {
+      "HSV": 6,
+      "LBP": 8,
+      "HOG": 43,
+      "Diger": 11,
+      "Eşit ağırlık": 33,
+      "HOG × 3": 41
+    },
+    "90° dönüş": {
+      "HSV": 47,
+      "LBP": 1,
+      "HOG": 0,
+      "Diger": 40,
+      "Eşit ağırlık": 42,
+      "HOG × 3": 34
+    }
+  }
+}
